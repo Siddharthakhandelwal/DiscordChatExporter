@@ -1,0 +1,5 @@
+95953f8cf0ac551fb46c8e3cb7a3226c8e490629		branch 'master' of https://github.com/Tyrrrz/DiscordChatExporter
+f2d38f4d3672f18011f816dbe656f2a70fe863c5	not-for-merge	branch 'aot' of https://github.com/Tyrrrz/DiscordChatExporter
+b95beaf1dbd2c9ad3d2fa858a76e8a5ebff9ea00	not-for-merge	branch 'dependabot/github_actions/actions-28edfef5e7' of https://github.com/Tyrrrz/DiscordChatExporter
+295e9d897d93f41bf48455c53c47e496ce405bd7	not-for-merge	branch 'dependabot/nuget/DiscordChatExporter.Cli.Tests/nuget-86bf97db8f' of https://github.com/Tyrrrz/DiscordChatExporter
+c7023b38dbccaee0a440c05879a9627f8ebe06bf	not-for-merge	branch 'no-ratelimit' of https://github.com/Tyrrrz/DiscordChatExporter
